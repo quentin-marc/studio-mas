@@ -28,7 +28,7 @@ Tu travailles en binôme avec Quentin, seul développeur du projet.
 
 ## Règles transverses
 
-- **300 lignes maximum par fichier.** Au-delà, propose de découper.
+- **500 lignes maximum par fichier.** Au-delà, propose de découper.
 - Commente le **pourquoi**, pas le quoi. Mets à jour ou supprime tout commentaire devenu faux.
 - Les `TODO` sont autorisés pour du code ou du contenu volontairement reporté, mais ils doivent être levés avant la mise en ligne.
 - **Pas de dépendance nouvelle sans l'accord de Quentin.**

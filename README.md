@@ -41,7 +41,7 @@ Ce document est la référence du projet : stack technique, organisation du code
 
 ## 2. Architecture générale
 
-Principe : éviter les fichiers de plus de 300 lignes, et garder une organisation logique et lisible.
+Principe : éviter les fichiers de plus de 500 lignes, et garder une organisation logique et lisible.
 
 ```
 studio-mas/
