@@ -1,0 +1,41 @@
+.texte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.photo {
+  height: var(--photo-260);
+  border-radius: var(--arrondi-20);
+}
+
+.cadragePortrait {
+  object-position: center 20%;
+}
+
+.cadrageNoirEtBlanc {
+  object-position: center 40%;
+}
+
+@media (min-width: 640px) {
+  .photos {
+    gap: var(--space-16);
+  }
+
+  .photo {
+    height: var(--photo-400);
+    border-radius: var(--arrondi-24);
+  }
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-440);
+  }
+}

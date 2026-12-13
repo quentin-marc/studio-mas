@@ -1,0 +1,53 @@
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-28);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+}
+
+.photo {
+  height: var(--photo-240);
+}
+
+.cadrageHaut {
+  object-position: center 30%;
+}
+
+@media (min-width: 640px) {
+  .contenu {
+    gap: var(--space-40);
+  }
+
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-24);
+  }
+
+  .photo {
+    height: var(--photo-300);
+  }
+
+  /* Trois photos sur deux colonnes : la dernière prend toute la largeur. */
+  .grille > :last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grille > :last-child {
+    grid-column: auto;
+  }
+
+  .photo {
+    height: var(--photo-420);
+  }
+}

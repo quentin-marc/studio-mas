@@ -1,0 +1,32 @@
+.texte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.cadre {
+  background: var(--couleur-fond);
+  border-radius: var(--arrondi-24);
+  padding: var(--space-16);
+}
+
+.photo {
+  height: var(--photo-240);
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .cadre {
+    padding: var(--space-32);
+  }
+
+  .photo {
+    height: var(--photo-340);
+  }
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-380);
+  }
+}

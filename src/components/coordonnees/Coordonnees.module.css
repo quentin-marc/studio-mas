@@ -1,0 +1,58 @@
+.grille {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-22);
+}
+
+.element {
+  display: flex;
+  gap: var(--space-14);
+  align-items: flex-start;
+}
+
+.intitule {
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+  color: var(--couleur-texte);
+}
+
+.valeur {
+  margin: var(--space-4) 0 0;
+  font-size: var(--texte-16);
+  line-height: var(--interligne-liste);
+  color: var(--couleur-texte-doux);
+  overflow-wrap: anywhere;
+}
+
+/* Les liens tel: et mailto: gardent une zone cliquable confortable sur mobile. */
+.lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--couleur-accent);
+  text-decoration: none;
+}
+
+.lien:hover {
+  text-decoration: underline;
+}
+
+.telephone {
+  font-weight: var(--graisse-forte);
+}
+
+@media (min-width: 640px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-28);
+  }
+
+  .intitule {
+    font-size: var(--texte-16);
+  }
+
+  .valeur {
+    font-size: var(--texte-17);
+  }
+}

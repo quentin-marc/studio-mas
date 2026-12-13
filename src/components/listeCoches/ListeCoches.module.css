@@ -1,0 +1,22 @@
+.liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-14);
+}
+
+.element {
+  display: flex;
+  gap: var(--space-12);
+  align-items: flex-start;
+  font-size: var(--texte-17);
+  line-height: var(--interligne-liste);
+}
+
+.coche {
+  flex-shrink: 0;
+  margin-top: var(--space-3);
+  color: var(--couleur-accent);
+}

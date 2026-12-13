@@ -1,0 +1,87 @@
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-28);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+  align-items: start;
+}
+
+.portrait {
+  height: var(--photo-240);
+}
+
+.cadragePortrait {
+  object-position: center 20%;
+}
+
+.cadrageNoirEtBlanc {
+  object-position: center 40%;
+}
+
+/* Sur mobile et tablette, le drone et le labo passent sous les portraits, en pleine largeur. */
+.colonneDroite {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+}
+
+.drone {
+  height: var(--photo-196);
+}
+
+.labo {
+  height: var(--photo-120);
+}
+
+@media (min-width: 640px) {
+  .contenu {
+    gap: var(--space-48);
+  }
+
+  .grille,
+  .colonneDroite {
+    gap: var(--space-24);
+  }
+
+  .portrait {
+    height: var(--photo-420);
+  }
+
+  .colonneDroite {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .drone,
+  .labo {
+    height: var(--photo-186);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: 1fr 1fr 1.5fr;
+  }
+
+  .portrait {
+    height: var(--photo-476);
+  }
+
+  .colonneDroite {
+    grid-column: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .drone {
+    height: var(--photo-270);
+  }
+
+  .labo {
+    height: var(--photo-148);
+  }
+}

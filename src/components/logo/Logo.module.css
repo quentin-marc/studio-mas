@@ -1,0 +1,82 @@
+.logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--cible-min);
+  justify-content: center;
+  text-decoration: none;
+  line-height: var(--interligne-serre);
+}
+
+.studio {
+  font-family: var(--police-texte);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-9);
+  letter-spacing: var(--approche-logo-studio);
+  padding-left: var(--approche-logo-studio);
+  color: var(--couleur-or);
+}
+
+.mas {
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-logo);
+  font-size: var(--texte-28);
+  letter-spacing: var(--approche-logo-mas);
+  padding-left: var(--approche-logo-mas);
+  color: var(--couleur-fond);
+}
+
+.filet {
+  width: var(--largeur-filet-logo-mobile);
+  height: var(--epaisseur-filet);
+  background: var(--couleur-or);
+}
+
+.grande {
+  gap: var(--space-3);
+}
+
+.grande .studio {
+  font-size: var(--texte-11);
+}
+
+.grande .mas {
+  font-size: var(--texte-36);
+}
+
+.grande .filet {
+  width: var(--largeur-filet-logo-pc);
+}
+
+@media (min-width: 640px) {
+  .adaptative {
+    gap: var(--space-3);
+  }
+
+  .adaptative .studio {
+    font-size: var(--texte-10);
+  }
+
+  .adaptative .mas {
+    font-size: var(--texte-32);
+  }
+
+  .adaptative .filet {
+    width: var(--largeur-filet-logo-tablette);
+  }
+}
+
+@media (min-width: 1024px) {
+  .adaptative .studio {
+    font-size: var(--texte-11);
+  }
+
+  .adaptative .mas {
+    font-size: var(--texte-36);
+  }
+
+  .adaptative .filet {
+    width: var(--largeur-filet-logo-pc);
+  }
+}

@@ -1,0 +1,30 @@
+.pastille {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: var(--arrondi-pilule);
+  color: var(--couleur-accent);
+  width: var(--pastille-icone);
+  height: var(--pastille-icone);
+}
+
+.gris {
+  background: var(--couleur-fond-gris);
+}
+
+.blanc {
+  background: var(--couleur-fond);
+}
+
+.grande {
+  width: var(--pastille-icone-grande);
+  height: var(--pastille-icone-grande);
+}
+
+@media (min-width: 640px) {
+  .adaptative {
+    width: var(--pastille-icone-grande);
+    height: var(--pastille-icone-grande);
+  }
+}

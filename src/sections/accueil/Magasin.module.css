@@ -1,0 +1,23 @@
+.texte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.photo {
+  height: var(--photo-220);
+  border-radius: var(--arrondi-24);
+}
+
+@media (min-width: 640px) {
+  .photo {
+    height: var(--photo-320);
+    border-radius: var(--arrondi-24);
+  }
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-380);
+  }
+}

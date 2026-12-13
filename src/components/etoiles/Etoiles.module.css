@@ -1,0 +1,5 @@
+.etoiles {
+  display: flex;
+  gap: var(--space-3);
+  color: var(--couleur-or);
+}

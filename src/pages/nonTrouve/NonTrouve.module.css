@@ -1,0 +1,25 @@
+.page {
+  min-height: var(--hauteur-min-hero-page);
+  padding: var(--space-130) var(--space-20) var(--space-56);
+  background: var(--couleur-fond-sombre);
+  color: var(--couleur-fond);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-20);
+  text-align: center;
+}
+
+.titre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-44);
+  line-height: var(--interligne-hero);
+}
+
+.texte {
+  margin: 0;
+  color: var(--blanc-80);
+}

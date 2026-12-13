@@ -1,0 +1,29 @@
+.photo {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.arrondie {
+  border-radius: var(--arrondi-18);
+}
+
+.figure {
+  margin: 0;
+}
+
+.legende {
+  margin-top: var(--space-10);
+  font-size: var(--texte-14);
+  color: var(--couleur-texte-doux);
+}
+
+@media (min-width: 640px) {
+  .arrondie {
+    border-radius: var(--arrondi-20);
+  }
+
+  .legende {
+    font-size: var(--texte-16);
+  }
+}

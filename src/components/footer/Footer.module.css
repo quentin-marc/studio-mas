@@ -1,0 +1,131 @@
+.pied {
+  background: var(--couleur-fond-sombre);
+  color: var(--couleur-pied-texte);
+  padding: var(--space-56) var(--space-20) var(--space-40);
+}
+
+.contenu {
+  max-width: var(--largeur-contenu);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-48);
+}
+
+.colonnes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.marque {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-18);
+  align-items: flex-start;
+}
+
+.slogan {
+  margin: 0;
+  max-width: var(--largeur-texte-pied);
+  color: var(--couleur-pied-lien);
+  font-size: var(--texte-15);
+}
+
+.plan,
+.coordonnees {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: var(--texte-15);
+  font-style: normal;
+  color: var(--couleur-pied-lien);
+}
+
+.coordonnees > span {
+  padding: var(--space-10) 0;
+}
+
+/* Liens empilés : chacun garde 44 px de haut pour le doigt. */
+.lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--couleur-pied-lien);
+  text-decoration: none;
+}
+
+.lien:hover {
+  color: var(--couleur-fond);
+  text-decoration: underline;
+}
+
+.telephone {
+  color: var(--couleur-fond);
+  font-weight: var(--graisse-forte);
+}
+
+.souligne {
+  text-decoration: underline;
+}
+
+.bas {
+  border-top: var(--epaisseur-filet) solid var(--couleur-pied-separateur);
+  padding-top: var(--space-24);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-12);
+  font-size: var(--texte-14);
+  color: var(--couleur-pied-discret);
+}
+
+.lienDiscret {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--couleur-pied-discret);
+}
+
+.lienDiscret:hover {
+  color: var(--couleur-fond);
+}
+
+@media (min-width: 640px) {
+  .pied {
+    padding: var(--space-72) var(--space-40) var(--space-40);
+  }
+
+  .colonnes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-40);
+  }
+
+  .marque {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pied {
+    padding: var(--space-72) var(--space-80) var(--space-40);
+  }
+
+  .colonnes {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: var(--space-64);
+  }
+
+  .marque {
+    grid-column: auto;
+  }
+
+  .slogan,
+  .plan,
+  .coordonnees,
+  .bas {
+    font-size: var(--texte-16);
+  }
+}

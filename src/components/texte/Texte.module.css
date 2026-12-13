@@ -1,0 +1,26 @@
+.texte {
+  margin: 0;
+}
+
+.doux {
+  font-size: var(--texte-17);
+  line-height: var(--interligne-ample);
+  color: var(--couleur-texte-doux);
+}
+
+.accroche {
+  font-size: var(--texte-19);
+  font-weight: var(--graisse-moyenne);
+  line-height: var(--interligne-accroche);
+  color: var(--couleur-texte);
+}
+
+.limite {
+  max-width: var(--largeur-texte-hero);
+}
+
+@media (min-width: 1024px) {
+  .accroche {
+    font-size: var(--texte-22);
+  }
+}

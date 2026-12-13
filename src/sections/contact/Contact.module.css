@@ -1,0 +1,48 @@
+.coordonnees {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.plan {
+  position: relative;
+  display: block;
+  text-decoration: none;
+}
+
+.carte {
+  height: var(--photo-220);
+}
+
+.badge {
+  position: absolute;
+  left: var(--space-16);
+  bottom: var(--space-16);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--cible-min);
+  padding: 0 var(--space-16);
+  border-radius: var(--arrondi-pilule);
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-size: var(--texte-15);
+  font-weight: var(--graisse-forte);
+  box-shadow: var(--ombre-badge);
+}
+
+.plan:hover .badge {
+  text-decoration: underline;
+}
+
+@media (min-width: 640px) {
+  .carte {
+    height: var(--photo-320);
+  }
+}
+
+@media (min-width: 1024px) {
+  .carte {
+    height: var(--photo-300);
+  }
+}

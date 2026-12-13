@@ -1,0 +1,110 @@
+.entete {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  padding: 0 var(--space-20);
+}
+
+.barre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  height: var(--hauteur-entete-mobile);
+}
+
+.navigation {
+  display: none;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.contact {
+  display: none;
+}
+
+.boutonMenu {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-10);
+  min-height: var(--hauteur-bouton-compact);
+  padding: 0 var(--space-18) 0 var(--space-20);
+  border-radius: var(--arrondi-pilule);
+  background: var(--blanc-14);
+  color: var(--couleur-fond);
+  border: var(--epaisseur-filet) solid var(--blanc-40);
+  backdrop-filter: var(--flou-verre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-15);
+  letter-spacing: var(--approche-bouton);
+  cursor: pointer;
+}
+
+.boutonMenu:hover {
+  opacity: 0.88;
+}
+
+@media (min-width: 640px) {
+  .entete {
+    padding: 0 var(--space-40);
+  }
+
+  .barre {
+    height: var(--hauteur-entete-tablette);
+  }
+
+  .contact {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 1024px) {
+  .entete {
+    padding: 0 var(--space-80);
+  }
+
+  .barre {
+    max-width: var(--largeur-entete);
+    margin: 0 auto;
+    gap: var(--space-28);
+    height: var(--hauteur-entete-pc);
+    border-bottom: var(--epaisseur-filet) solid var(--blanc-16);
+  }
+
+  .navigation {
+    display: flex;
+    align-items: center;
+    gap: var(--space-26);
+  }
+
+  .boutonMenu {
+    display: none;
+  }
+}
+
+.lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--blanc-90);
+  text-decoration: none;
+  font-size: var(--texte-16);
+  font-weight: var(--graisse-moyenne);
+  white-space: nowrap;
+  border-bottom: var(--epaisseur-soulignement) solid transparent;
+}
+
+.lien:hover {
+  color: var(--couleur-fond);
+}
+
+.actif {
+  color: var(--couleur-fond);
+  border-bottom-color: var(--couleur-or);
+}

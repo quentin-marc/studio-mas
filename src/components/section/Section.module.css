@@ -1,0 +1,61 @@
+.section {
+  padding: var(--space-56) var(--space-20);
+}
+
+.blanc {
+  background: var(--couleur-fond);
+}
+
+.gris {
+  background: var(--couleur-fond-gris);
+}
+
+.contenu {
+  max-width: var(--largeur-contenu);
+  margin: 0 auto;
+}
+
+.sansHaut {
+  padding-top: 0;
+}
+
+.sansBas {
+  padding-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .section {
+    padding: var(--space-88) var(--space-40);
+  }
+
+  .sansHaut {
+    padding-top: 0;
+  }
+
+  .sansBas {
+    padding-bottom: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .accueil {
+    padding: var(--space-120) var(--space-80);
+  }
+
+  .page {
+    padding: var(--space-112) var(--space-80);
+  }
+
+  .serre {
+    padding-top: var(--space-96);
+    padding-bottom: var(--space-96);
+  }
+
+  .sansHaut {
+    padding-top: 0;
+  }
+
+  .sansBas {
+    padding-bottom: 0;
+  }
+}
