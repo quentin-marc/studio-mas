@@ -61,6 +61,8 @@ studio-mas/
 │   │   └── accueil/
 │   │       ├── Accueil.tsx
 │   │       └── Accueil.module.css
+│   ├── constants/                       # Données partagées : coordonnées, routes, images
+│   ├── hooks/                           # Hooks React transverses (ex. titre et description de page)
 │   ├── main.tsx                         # Point d'entrée : montage de React dans le DOM
 │   └── global.css                       # Styles globaux et variables (tokens) du design
 ├── index.html
@@ -126,6 +128,15 @@ Pas de tests automatisés. La qualité repose sur :
 
 - **Pas de préproduction** : on vérifie en local (`pnpm build` puis `pnpm preview`), puis on met en production.
 - Le build produit des fichiers statiques dans `dist/`.
+- **Version de test sur GitHub Pages** (branche `gh-pages`, qui ne contient que le build) :
+
+  ```bash
+  BASE_PATH=/studio-mas/ pnpm build
+  cp dist/index.html dist/404.html   # les routes du site s'ouvrent aussi en accès direct
+  ```
+
+  puis publier le contenu de `dist/` sur la branche `gh-pages`. Le site est servi sur
+  `https://quentin-marc.github.io/studio-mas/`.
 
 ---
 
